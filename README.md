@@ -1,92 +1,49 @@
 # NHS Healthcare Data Platform
 
+## Project Overview
 
-## Overview
+An enterprise healthcare data platform simulation designed to demonstrate how modern healthcare organisations integrate, process, govern, and analyse data using scalable cloud data engineering practices.
 
-An enterprise healthcare data platform designed to integrate healthcare data sources into a secure, scalable analytics platform using AWS and Snowflake.
+The platform follows a production-style architecture using AWS cloud services and Snowflake to build a secure, scalable, and analytics-ready data ecosystem.
 
+The objective is to simulate the responsibilities of a Lead Data Engineer designing a healthcare data platform that supports operational reporting, analytics, and AI-driven decision making.
 
-## Business Objective
+---
 
-The objective of this platform is to enable healthcare organisations to analyse:
+# Business Problem
+
+Healthcare organisations generate large volumes of data from multiple disconnected systems including:
+
+- Electronic Patient Records (EPR)
+- Hospital Administration Systems
+- Laboratory Systems
+- Pharmacy Systems
+- Workforce Systems
+- Financial Systems
+
+The challenge is to build a trusted enterprise data platform that can:
+
+- Integrate data from multiple sources
+- Improve data quality and reliability
+- Provide a single source of truth
+- Enable operational and strategic decision-making
+- Support analytics and AI applications
+
+---
+
+# Business Objectives
+
+The platform enables healthcare organisations to analyse:
 
 - Patient flow
 - Hospital operations
 - Waiting times
 - Resource utilisation
 - Healthcare costs
+- Clinical and operational performance
 
+---
 
-## Architecture
+# Enterprise Data Architecture
 
-The platform follows a modern cloud data architecture:
-
-Sources
-↓
-AWS Data Lake
-↓
-ETL Processing
-↓
-Snowflake Data Warehouse
-↓
-Analytics and AI
-
-
-## Technology Stack
-
-Programming:
-- Python
-- SQL
-
-
-Cloud:
-- AWS S3
-- AWS Glue
-- AWS Lambda
-
-
-Processing:
-- PySpark
-
-
-Warehouse:
-- Snowflake
-
-
-Orchestration:
-- Apache Airflow
-
-
-Infrastructure:
-- Terraform
-
-
-DevOps:
-- GitHub Actions
-
-
-## Data Architecture
-
-Medallion Architecture:
-
-Bronze:
-Raw healthcare data
-
-Silver:
-Cleaned validated data
-
-Gold:
-Business-ready analytics datasets
-
-
-## Project Goals
-
-Demonstrate enterprise-level data engineering capabilities including:
-
-- Data ingestion
-- Data transformation
-- Data modelling
-- Data quality
-- Governance
-- Security
-- Cloud deployment
+The platform follows a modern cloud-based data architecture:
